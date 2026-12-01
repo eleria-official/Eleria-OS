@@ -1,5 +1,6 @@
 # Eleria OS
 **Your space. Your flow.**
+# <kbd>[Create an Issue](https://github.com/eleria-official/Eleria-OS/issues/new)</kbd>
 
 ## What is Eleria OS?
 Eleria OS is a next-generation operating system based on Debian 13 Trixie. Using X11 paired with an edited Chromium, your whole desktop is made of one single HTML file. *ONE.*
